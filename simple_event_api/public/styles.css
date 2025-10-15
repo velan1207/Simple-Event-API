@@ -1,0 +1,10 @@
+body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0}
+.container{display:flex;gap:20px;padding:20px}
+#controls{width:280px}
+#main{flex:1}
+input{display:block;margin:6px 0;padding:6px;width:100%}
+button{margin:6px 0;padding:8px}
+pre{background:#f4f4f4;padding:10px}
+ul{list-style:none;padding:0}
+li{padding:6px;border-bottom:1px solid #ddd;cursor:pointer}
+li:hover{background:#f9f9f9}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Event Management UI</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Event Management</h1>
+    <div id="controls">
+      <h2>Create User</h2>
+      <input id="userName" placeholder="Name" />
+      <input id="userEmail" placeholder="Email" />
+      <button id="createUser">Create User</button>
+
+      <h2>Create Event</h2>
+      <input id="eventTitle" placeholder="Title" />
+      <input id="eventStart" placeholder="Start (ISO)" />
+      <input id="eventLocation" placeholder="Location" />
+      <input id="eventCapacity" placeholder="Capacity" type="number" />
+      <button id="createEvent">Create Event</button>
+    </div>
+
+    <div id="main">
+      <h2>Upcoming Events</h2>
+      <ul id="events"></ul>
+
+      <h2>Selected Event</h2>
+      <pre id="eventDetails">Select an event</pre>
+
+      <h2>Actions</h2>
+      <input id="actionUserId" placeholder="Your user id" />
+      <button id="registerBtn">Register</button>
+      <button id="cancelBtn">Cancel Registration</button>
+      <button id="statsBtn">Stats</button>
+      <pre id="result"></pre>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
